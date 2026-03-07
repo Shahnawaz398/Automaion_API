@@ -29,4 +29,7 @@ class B:
             print(z)
         except:
             print("Please enter valid numeric numbers")
+            
+            
+            ## ky bhai kaisa hai
 
